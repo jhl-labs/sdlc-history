@@ -1,0 +1,281 @@
+.stage-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 10px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 8px;
+  position: relative;
+  width: 115px;
+  height: 110px;
+  overflow: hidden;
+}
+
+.stage:hover {
+  background: rgba(255,255,255,0.1);
+  border-color: rgba(255,255,255,0.3);
+  transform: translateY(-2px);
+  transition: all 0.2s ease;
+}
+
+/* Badge Row */
+.stage-badge-row {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2px;
+}
+
+.badge {
+  font-size: 0.42rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.2px;
+}
+
+/* Domain Badges */
+.badge-human {
+  background: linear-gradient(135deg, #0ea5e9, #06b6d4);
+  color: white;
+  box-shadow: 0 2px 8px rgba(14,165,233,0.4);
+}
+
+.badge-auto {
+  background: linear-gradient(135deg, #10b981, #34d399);
+  color: white;
+  box-shadow: 0 2px 8px rgba(16,185,129,0.4);
+}
+
+.badge-ai {
+  background: linear-gradient(135deg, #f59e0b, #f97316);
+  color: white;
+  box-shadow: 0 2px 8px rgba(245,158,11,0.4);
+}
+
+.badge-agent {
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  color: white;
+  box-shadow: 0 2px 8px rgba(139,92,246,0.4);
+}
+
+/* Stage Name */
+.stage-name {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: white;
+  text-align: center;
+  line-height: 1.2;
+}
+
+/* Automation Bar */
+.auto-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.auto-bar {
+  flex: 1;
+  height: 4px;
+  background: rgba(255,255,255,0.12);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.auto-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6 0%, #10b981 50%, #8b5cf6 100%);
+  border-radius: 2px;
+}
+
+.auto-pct {
+  font-size: 0.55rem;
+  font-weight: 700;
+  color: rgba(255,255,255,0.8);
+  min-width: 26px;
+  text-align: right;
+}
+
+/* Tools */
+.stage-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  justify-content: center;
+}
+
+.tool-tag {
+  padding: 1px 4px;
+  background: rgba(59,130,246,0.2);
+  border: 1px solid rgba(59,130,246,0.35);
+  border-radius: 3px;
+  font-size: 0.42rem;
+  color: #93c5fd;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tool-more {
+  font-size: 0.4rem;
+  color: rgba(255,255,255,0.5);
+  padding: 1px 3px;
+}
+
+/* Keywords */
+.stage-keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  justify-content: center;
+  margin-top: auto;
+}
+
+.kw-tag {
+  font-size: 0.4rem;
+  color: rgba(255,255,255,0.6);
+  background: rgba(255,255,255,0.06);
+  padding: 1px 4px;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+
+/* ============================================
+   DOMAIN: Human (사람 중심)
+============================================ */
+.stage.domain-human {
+  background: linear-gradient(135deg, rgba(14,165,233,0.12) 0%, rgba(6,182,212,0.05) 100%);
+  border-color: rgba(14,165,233,0.4);
+  box-shadow: 0 0 15px rgba(14,165,233,0.08);
+}
+
+.stage.domain-human::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #0ea5e9, #06b6d4);
+  border-radius: 10px 10px 0 0;
+}
+
+.stage.domain-human .tool-tag {
+  background: rgba(14,165,233,0.2);
+  border-color: rgba(14,165,233,0.4);
+  color: #7dd3fc;
+}
+
+.stage.domain-human .auto-fill {
+  background: linear-gradient(90deg, #0ea5e9 0%, #06b6d4 100%);
+}
+
+/* ============================================
+   DOMAIN: Automation (자동화)
+============================================ */
+.stage.domain-auto {
+  background: linear-gradient(135deg, rgba(16,185,129,0.12) 0%, rgba(52,211,153,0.05) 100%);
+  border-color: rgba(16,185,129,0.4);
+  box-shadow: 0 0 15px rgba(16,185,129,0.08);
+}
+
+.stage.domain-auto::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #10b981, #34d399);
+  border-radius: 10px 10px 0 0;
+}
+
+.stage.domain-auto .tool-tag {
+  background: rgba(16,185,129,0.2);
+  border-color: rgba(16,185,129,0.4);
+  color: #6ee7b7;
+}
+
+.stage.domain-auto .auto-fill {
+  background: linear-gradient(90deg, #10b981 0%, #34d399 100%);
+}
+
+/* ============================================
+   DOMAIN: AI Enhanced (AI 보조)
+============================================ */
+.stage.domain-ai {
+  background: linear-gradient(135deg, rgba(245,158,11,0.15) 0%, rgba(249,115,22,0.05) 100%);
+  border-color: rgba(245,158,11,0.45);
+  box-shadow: 0 0 20px rgba(245,158,11,0.1);
+}
+
+.stage.domain-ai::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #f59e0b, #f97316);
+  border-radius: 10px 10px 0 0;
+}
+
+.stage.domain-ai .tool-tag {
+  background: rgba(245,158,11,0.2);
+  border-color: rgba(245,158,11,0.4);
+  color: #fcd34d;
+}
+
+.stage.domain-ai .auto-fill {
+  background: linear-gradient(90deg, #f59e0b 0%, #f97316 100%);
+}
+
+/* ============================================
+   DOMAIN: Agent Driven (Agent 주도)
+============================================ */
+.stage.domain-agent {
+  background: linear-gradient(135deg, rgba(139,92,246,0.18) 0%, rgba(236,72,153,0.08) 100%);
+  border-color: rgba(139,92,246,0.5);
+  box-shadow: 0 0 25px rgba(139,92,246,0.15);
+}
+
+.stage.domain-agent::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #8b5cf6, #ec4899);
+  border-radius: 10px 10px 0 0;
+}
+
+.stage.domain-agent .stage-name {
+  color: #f3e8ff;
+}
+
+.stage.domain-agent .tool-tag {
+  background: rgba(139,92,246,0.25);
+  border-color: rgba(139,92,246,0.5);
+  color: #c4b5fd;
+}
+
+.stage.domain-agent .auto-fill {
+  background: linear-gradient(90deg, #8b5cf6 0%, #ec4899 100%);
+}
+
+/* Arrow */
+.stage-arrow {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  opacity: 0.6;
+}

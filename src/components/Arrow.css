@@ -1,0 +1,18 @@
+.arrow {
+  flex-shrink: 0;
+}
+
+.arrow-horizontal {
+  width: 40px;
+  height: 20px;
+}
+
+.arrow-vertical {
+  width: 20px;
+  height: 40px;
+}
+
+.arrow-down-turn {
+  width: 60px;
+  height: 60px;
+}
