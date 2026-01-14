@@ -293,32 +293,46 @@
 
 .lane-header {
   display: flex;
-  align-items: center;
-  gap: 10px;
-  min-width: 140px;
-  max-width: 140px;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 160px;
+  max-width: 160px;
   flex-shrink: 0;
+  padding: 6px 10px;
+  background: rgba(0,0,0,0.2);
+  border-radius: 8px;
 }
 
 .lane-icon {
-  font-size: 1.5rem;
+  font-size: 1.2rem;
 }
 
 .lane-info {
   display: flex;
-  flex-direction: column;
-  gap: 2px;
+  align-items: center;
+  gap: 8px;
 }
 
 .lane-title {
-  font-size: 0.8rem;
+  font-size: 0.7rem;
   font-weight: 700;
   color: white;
 }
 
 .lane-desc {
+  font-size: 0.5rem;
+  color: rgba(255,255,255,0.6);
+  line-height: 1.2;
+}
+
+.lane-executor {
   font-size: 0.55rem;
-  color: rgba(255,255,255,0.5);
+  font-weight: 600;
+  color: rgba(255,255,255,0.9);
+  padding: 4px 8px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 4px;
+  border-left: 2px solid var(--era-color);
 }
 
 .lane-stages {

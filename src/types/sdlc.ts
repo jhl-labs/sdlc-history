@@ -50,6 +50,13 @@ export interface Quote {
   type: 'insight' | 'warning' | 'tip' | 'change';
 }
 
+export interface LaneInfo {
+  title: string;
+  desc: string;
+  icon: string;
+  executor: string; // 누가 실행하는지: Human, Script, AI, Agent
+}
+
 export interface Era {
   id: string;
   name: string;
@@ -57,6 +64,8 @@ export interface Era {
   yearRange: string;
   color: string;
   tagline: string;
+  developerLane: LaneInfo;
+  infraLane: LaneInfo;
   developerStages: Stage[];
   infraStages: Stage[];
   cicd: CICDConfig;

@@ -99,11 +99,12 @@ export function EraSlide({ era, index, total }: EraSlideProps) {
         {/* Developer Lane */}
         <div className="pipeline-lane dev-lane">
           <div className="lane-header">
-            <span className="lane-icon">💻</span>
+            <span className="lane-icon">{era.developerLane.icon}</span>
             <div className="lane-info">
-              <span className="lane-title">Developer Lane</span>
-              <span className="lane-desc">로컬 개발 환경</span>
+              <span className="lane-title">{era.developerLane.title}</span>
+              <span className="lane-desc">{era.developerLane.desc}</span>
             </div>
+            <span className="lane-executor">{era.developerLane.executor}</span>
           </div>
           <div className="lane-stages">
             {era.developerStages.map((stage, i) => (
@@ -120,11 +121,12 @@ export function EraSlide({ era, index, total }: EraSlideProps) {
         {/* Infrastructure Lane */}
         <div className="pipeline-lane infra-lane">
           <div className="lane-header">
-            <span className="lane-icon">☁️</span>
+            <span className="lane-icon">{era.infraLane.icon}</span>
             <div className="lane-info">
-              <span className="lane-title">Infrastructure Lane</span>
-              <span className="lane-desc">CI/CD & 프로덕션 환경</span>
+              <span className="lane-title">{era.infraLane.title}</span>
+              <span className="lane-desc">{era.infraLane.desc}</span>
             </div>
+            <span className="lane-executor">{era.infraLane.executor}</span>
           </div>
           <div className="lane-stages">
             {era.infraStages.map((stage, i) => (
