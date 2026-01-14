@@ -45,6 +45,7 @@ export function PipelineStage({ stage, color, isLast }: PipelineStageProps) {
 
         {/* Stage Name */}
         <div className="stage-name">{stage.name}</div>
+        {stage.subLabel && <div className="stage-sublabel">{stage.subLabel}</div>}
 
         {/* Automation Bar */}
         <div className="auto-bar-wrap">

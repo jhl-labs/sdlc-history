@@ -76,6 +76,16 @@
   line-height: 1.2;
 }
 
+/* Stage SubLabel (시대별 특성) */
+.stage-sublabel {
+  font-size: 0.48rem;
+  font-weight: 500;
+  color: rgba(255,255,255,0.6);
+  text-align: center;
+  line-height: 1.1;
+  margin-top: -2px;
+}
+
 /* Automation Bar */
 .auto-bar-wrap {
   display: flex;
